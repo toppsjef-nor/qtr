@@ -1,0 +1,17 @@
+load("@rules_cc//cc:cc_test.bzl", "cc_test")
+
+cc_test(
+    name = "unittest",
+    srcs = ["Qtr_Render_AlignTest.cpp",
+            "Qtr_Render_AspectRatioTest.cpp",
+            "Qtr_Render_FractionallySizedBoxTest.cpp",
+            "Qtr_Render_ParagraphTest.cpp",
+            "Qtr_Render_SizedBoxTest.cpp"],
+    timeout = "short",
+    includes   = ["."],
+    deps = ["//qtr/render:lib",
+            "//qtr/support:lib",
+            "//qtr/test_support:lib",
+            "@googletest//:gtest",
+            "@googletest//:gtest_main"],
+)

@@ -1,0 +1,13 @@
+load("@rules_cc//cc:cc_test.bzl", "cc_test")
+
+cc_test(
+    name = "unittest",
+    srcs = ["Qtr_Support_JsonFormatTest.cpp",
+            "Qtr_Support_JsonReaderTest.cpp",
+            "Qtr_Support_JsonWriterTest.cpp"],
+    includes   = ["."],
+    deps = ["//qtr/support:lib",
+            "@googletest//:gtest",
+            "@googletest//:gtest_main"],
+    timeout = "short",
+)

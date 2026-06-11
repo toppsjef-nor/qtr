@@ -1,0 +1,18 @@
+load("@rules_cc//cc:cc_binary.bzl", "cc_binary")
+
+
+cc_binary(
+    name = "demo.qtr.box",
+    srcs = ["Qtr_Demo_all.hpp",
+            "Qtr_Demo_ColoredBox.cpp",
+            "Qtr_Demo_Oval.cpp",
+            "Qtr_Demo_Stack.cpp",
+            "main.cpp"],
+    includes = ["."],
+    deps = ["//qtr/canvas:lib",
+            "//qtr/element:lib",
+            "//qtr/imgui/setup:lib",
+            "//qtr/render:lib",
+            "//qtr/option:lib",
+            "//qtr/widget:lib"],
+)

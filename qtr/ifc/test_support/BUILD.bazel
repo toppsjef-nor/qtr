@@ -1,0 +1,10 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["Qtr_Widget_StatefulStub.hpp"],
+    srcs = ["Qtr_Widget_StatefulStub.cpp"],
+    includes   = ["."],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/ifc:lib"]
+)

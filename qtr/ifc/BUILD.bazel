@@ -1,0 +1,19 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_BuildContext.hpp",
+            "source/Qtr_Canvas.hpp",
+            "source/Qtr_Element_Base.hpp",
+            "source/Qtr_State_Base.hpp",
+            "source/Qtr_Widget_Base.hpp",
+            "source/Qtr_Widget_Proxy.hpp",
+            "source/Qtr_Widget_Ptr.hpp",
+            "source/Qtr_Widget_Stateful.hpp",
+            "source/Qtr_Widget_Stateless.hpp"],
+    srcs = ["source/Qtr_Widget_Stateful.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/math:lib",
+            "//qtr/option:lib"]
+)

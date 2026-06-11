@@ -1,0 +1,24 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_CanvasArgs.hpp",
+            "source/Qtr_CanvasPrinter.hpp",
+            "source/Qtr_CanvasSplitter.hpp",
+            "source/Qtr_ImGui_Canvas.hpp",
+            "source/Qtr_Text_calcTextSize.hpp",
+            "source/Qtr_Text_Painter.hpp"],
+    srcs = ["source/Qtr_CanvasArgs.cpp",
+            "source/Qtr_CanvasPrinter.cpp",
+            "source/Qtr_CanvasSplitter.cpp",
+            "source/Qtr_ImGui_Canvas.cpp",
+            "source/Qtr_Text_calcTextSize.cpp",
+            "source/Qtr_Text_Painter.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/data_type:lib",
+            "//qtr/ifc:lib",
+            "//qtr/math:lib",
+            "//qtr/option:lib",
+            "//qtr/imgui/setup:lib"]
+)

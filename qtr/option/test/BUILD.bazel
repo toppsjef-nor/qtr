@@ -1,0 +1,11 @@
+load("@rules_cc//cc:cc_test.bzl", "cc_test")
+
+cc_test(
+    name = "unittest",
+    srcs = ["Qtr_Option_VirtualKeyTest.cpp"],
+    includes = ["."],
+    timeout  = "short",
+    deps = ["//qtr/option:lib",
+            "@googletest//:gtest",
+            "@googletest//:gtest_main"],
+)

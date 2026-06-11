@@ -1,0 +1,12 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_CanvasStub.hpp",
+            "source/Qtr_Render_BoxStub.hpp"],
+    srcs = ["source/Qtr_CanvasStub.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/render:lib",
+            "//qtr/support:lib",]
+)

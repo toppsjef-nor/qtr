@@ -1,0 +1,26 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_Element_BaseHandler.hpp",
+            "source/Qtr_Element_BaseHandler_fwd.hpp",
+            "source/Qtr_Element_Builder.hpp",
+            "source/Qtr_Element_StatelessHandler.hpp",
+            "source/Qtr_Element_StatefulHandler.hpp",
+            "source/Qtr_Element_RootRenderBoxHandler.hpp",
+            "source/Qtr_Element_RenderBoxHandler.hpp",
+            "source/Qtr_Element_ProxyHandler.hpp",
+            "source/Qtr_Element_ComponentHandler.hpp"],
+    srcs = ["source/Qtr_Element_BaseHandler.cpp",
+            "source/Qtr_Element_Builder.cpp",
+            "source/Qtr_Element_ComponentHandler.cpp",
+            "source/Qtr_Element_RenderBoxHandler.cpp",
+            "source/Qtr_Element_RootRenderBoxHandler.cpp",
+            "source/Qtr_Element_StatefulHandler.cpp",
+            "source/Qtr_Element_StatelessHandler.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/ifc:lib",
+            "//qtr/render:lib",
+            "//qtr/widget:lib"]
+)

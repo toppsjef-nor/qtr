@@ -1,0 +1,17 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_Os_Windows_Input.hpp"],
+    srcs = ["source/Qtr_Os_Windows_Input.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/option:lib",
+            "//qtr/imgui/setup:lib"],
+    copts = ["-DNOMINMAX",
+             "-DWIN32_LEAN_AND_MEAN"],
+#    target_compatible_with = select({
+#        "@platforms//os:windows": [],
+#        "//conditions:default": ["@platforms//:incompatible"],
+#        }),
+)

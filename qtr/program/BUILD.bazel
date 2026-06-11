@@ -1,0 +1,16 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_Setup_Program.hpp",
+            "source/Qtr_Program.hpp"],
+    srcs = ["source/Qtr_Setup_Program.cpp",
+            "source/Qtr_Program.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/element:lib",
+            "//qtr/ifc:lib",
+            "//qtr/imgui/setup:lib",
+            "//qtr/render:lib",
+            "//qtr/widget:lib"]
+)

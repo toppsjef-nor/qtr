@@ -1,0 +1,18 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_Option_Axis.hpp",
+            "source/Qtr_Option_CrossAxisAlignment.hpp",
+            "source/Qtr_Option_MainAxisAlignment.hpp",
+            "source/Qtr_Option_PointMode.hpp",
+            "source/Qtr_Option_PointMode.ipp",
+            "source/Qtr_Option_TextAlign.hpp",
+            "source/Qtr_Option_VirtualKey.hpp"],
+    srcs = ["source/Qtr_Option_CrossAxisAlignment.cpp",
+            "source/Qtr_Option_MainAxisAlignment.cpp",
+            "source/Qtr_Option_TextAlign.cpp",
+            "source/Qtr_Option_VirtualKey.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+)

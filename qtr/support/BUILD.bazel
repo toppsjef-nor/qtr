@@ -1,0 +1,14 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_MACROS.hpp",
+            "source/Qtr_Support_JsonFormat.hpp",
+            "source/Qtr_Support_JsonFormat.ipp",
+            "source/Qtr_Support_JsonReader.hpp",
+            "source/Qtr_Support_JsonReader.ipp",
+            "source/Qtr_Support_JsonWriter.hpp",
+            "source/Qtr_Support_JsonWriter.ipp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+)

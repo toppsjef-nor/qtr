@@ -1,0 +1,11 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_Os_Input.hpp"],
+    srcs = ["source/Qtr_Os_Input.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/option:lib"] +
+           select({"@platforms//os:windows": ["//qtr/os/windows:lib"] }),
+)

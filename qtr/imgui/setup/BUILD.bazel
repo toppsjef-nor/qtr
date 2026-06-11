@@ -1,0 +1,15 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_Imgui_FontHandler.hpp",
+            "source/Qtr_Imgui_Program.hpp",
+            "source/Qtr_Imgui_Setup.hpp",
+            "source/Qtr_ImGuiFont_RobotoMedium.hpp"],
+    srcs = ["source/Qtr_Imgui_FontHandler.cpp",
+            "source/Qtr_Imgui_Setup_win_opengl3.cpp",
+            "source/Qtr_ImGuiFont_RobotoMedium.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["@imgui//:imgui"]
+)

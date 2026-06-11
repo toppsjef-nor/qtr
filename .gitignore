@@ -1,0 +1,7 @@
+CMakeLists.txt.user
+
+.bazel/
+bazel-*/
+build/
+out/
+.vs/

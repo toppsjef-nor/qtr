@@ -1,0 +1,15 @@
+load("@rules_cc//cc:cc_binary.bzl", "cc_binary")
+
+
+cc_binary(
+    name = "demo.qtr.rotate",
+    srcs = ["Qtr_Demo_Lines.hpp",
+            "Qtr_Demo_Lines.cpp",
+            "main.cpp"],
+    includes = ["."],
+    deps = ["//qtr/focus:lib",
+            "//qtr/option:lib",
+            "//qtr/program:lib",
+            "//qtr/render:lib",
+            "//qtr/widget:lib"]
+)

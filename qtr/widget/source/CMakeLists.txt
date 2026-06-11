@@ -1,0 +1,40 @@
+QTR_LIB(qtr.widget
+
+    -HPP
+        Qtr_Widget_Align.hpp
+        Qtr_Widget_AspectRatio.hpp
+        Qtr_Widget_ColoredBox.hpp
+        Qtr_Widget_Column.hpp
+        Qtr_Widget_ConstrainedBox.hpp
+        Qtr_Widget_Container.hpp
+        Qtr_Widget_DecorationBox.hpp
+        Qtr_Widget_Flex.hpp
+        Qtr_Widget_FractionallySizedBox.hpp
+        Qtr_Widget_OpenStateful.hpp
+        Qtr_Widget_RenderBoxCreator.cpp
+        Qtr_Widget_RichText.hpp
+        Qtr_Widget_Row.hpp
+        Qtr_Widget_SizedBox.hpp
+        Qtr_Widget_Stack.hpp
+ 
+    -CPP
+        Qtr_Widget_Align.cpp
+        Qtr_Widget_AspectRatio.cpp
+        Qtr_Widget_ColoredBox.cpp
+        Qtr_Widget_ConstrainedBox.cpp
+        Qtr_Widget_Container.cpp
+        Qtr_Widget_DecorationBox.cpp
+        Qtr_Widget_Flex.cpp
+        Qtr_Widget_FractionallySizedBox.cpp
+        Qtr_Widget_OpenStateful.cpp
+        Qtr_Widget_RenderBoxCreator.cpp
+        Qtr_Widget_RichText.cpp
+        Qtr_Widget_SizedBox.cpp
+        Qtr_Widget_Stack.cpp
+
+    -DEPENDS
+        qtr.canvas
+        qtr.data_type
+        qtr.ifc
+        qtr.render
+    )

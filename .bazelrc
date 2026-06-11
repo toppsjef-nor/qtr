@@ -1,0 +1,4 @@
+common --registry=https://raw.githubusercontent.com/bazelboost/registry/main
+common --registry=https://bcr.bazel.build
+common --cxxopt=/std:c++20
+common --cxxopt=/DABC_OS_WIN=1

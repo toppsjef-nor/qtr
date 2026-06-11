@@ -1,0 +1,16 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_Focus_fwd.hpp",
+            "source/Qtr_Focus_Manager.hpp",
+            "source/Qtr_Focus_Manager.ipp",
+            "source/Qtr_Focus_Node.hpp",
+            "source/Qtr_Focus_Node.ipp",
+            "source/Qtr_Focus_ScopeNode.hpp",
+            "source/Qtr_Focus_ScopeNode.ipp"],
+    srcs = [],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/services:lib"]
+)

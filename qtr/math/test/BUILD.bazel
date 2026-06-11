@@ -1,0 +1,16 @@
+load("@rules_cc//cc:cc_test.bzl", "cc_test")
+
+cc_test(
+    name = "unittest",
+    srcs = ["Qtr_AngleTest.cpp",
+            "Qtr_OffsetTest.cpp",
+            "Qtr_RealTest.cpp",
+            "Qtr_SizeTest.cpp",
+            "Qtr_SweepAngleTest.cpp",
+            "Qtr_utilsTest.cpp"],
+    includes = ["."],
+    timeout  = "short",
+    deps = ["//qtr/math:lib",
+            "@googletest//:gtest",
+            "@googletest//:gtest_main"],
+)

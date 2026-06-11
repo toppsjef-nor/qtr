@@ -1,0 +1,17 @@
+load("@rules_cc//cc:cc_library.bzl", "cc_library")
+
+cc_library(
+    name = "lib",
+    hdrs = ["source/Qtr_ChangeNotifier.hpp",
+            "source/Qtr_KeyEvent.hpp",
+            "source/Qtr_VirtualKeyNotifier.hpp"],
+    srcs = ["source/Qtr_VirtualKeyNotifier.cpp"],
+    includes   = ["source"],
+    visibility = ["//visibility:public"],
+    deps = ["//qtr/canvas:lib",
+            "//qtr/data_type:lib",
+            "//qtr/element:lib",
+            "//qtr/ifc:lib",
+            "//qtr/option:lib",
+            "//qtr/os/bind:lib"]
+)
